@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee
+         http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd">
+     <context-param>
+        <param-name>javax.faces.PROJECT_STAGE</param-name>
+        <param-value>Development</param-value>
+    </context-param>
+    <servlet>
+        <servlet-name>Faces Servlet</servlet-name>
+        <servlet-class>javax.faces.webapp.FacesServlet</servlet-class>
+        <load-on-startup>1</load-on-startup>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>Faces Servlet</servlet-name>
+        <url-pattern>*.xhtml</url-pattern>
+    </servlet-mapping>
+    <welcome-file-list>
+        <welcome-file>home.xhtml</welcome-file>
+    </welcome-file-list>
+    <security-constraint>
+    <web-resource-collection>
+        <web-resource-name>Public Access</web-resource-name>
+        <url-pattern>/</url-pattern>
+        <url-pattern>/home.xhtml</url-pattern>
+        <url-pattern>/login.xhtml</url-pattern>
+        <url-pattern>/register.xhtml</url-pattern>
+        <url-pattern>/resources/*</url-pattern>
+    </web-resource-collection>
+    </security-constraint>
+    <security-constraint>
+        <web-resource-collection>
+            <web-resource-name>Admin Pages</web-resource-name>
+            <url-pattern>/admin/*</url-pattern>
+        </web-resource-collection>
+        <auth-constraint>
+            <role-name>ADMIN</role-name>
+        </auth-constraint>
+    </security-constraint>
+
+    <security-constraint>
+    <web-resource-collection>
+        <web-resource-name>Faculty Area</web-resource-name>
+        <url-pattern>/faculty/*</url-pattern>
+    </web-resource-collection>
+    <auth-constraint>
+        <role-name>FACULTY</role-name>
+    </auth-constraint>
+</security-constraint>
+
+<security-constraint>
+    <web-resource-collection>
+        <web-resource-name>Student Area</web-resource-name>
+        <url-pattern>/student/*</url-pattern>
+    </web-resource-collection>
+    <auth-constraint>
+        <role-name>STUDENT</role-name>
+    </auth-constraint>
+</security-constraint>
+
+</web-app>

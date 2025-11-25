@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html">
+<h:head><title>Student Dashboard</title></h:head>
+<h:body>
+    <h2>Student Dashboard</h2>
+    <h:outputText value="Welcome, Student #{request.remoteUser}" />
+    <h:form>
+        <h:commandButton value="Logout" action="#{loginBean.logout}" />
+    </h:form>
+</h:body>
+</html>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html">
+
+<h:head>
+    <title>Smart Campus Portal</title>
+</h:head>
+
+<h:body style="
+      margin:0;
+      font-family:Arial, sans-serif;
+      background-color:#f5f5f5;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      height:100vh;
+">
+
+<div style="
+      background:#fff;
+      padding:30px;
+      width:350px;
+      text-align:center;
+      border-radius:8px;
+      box-shadow:0 0 15px rgba(0,0,0,0.1);
+">
+
+    <h1 style="margin-bottom:10px; color:#333;">Smart Campus Portal</h1>
+
+    <p style="color:#777; margin-bottom:20px;">
+        Welcome to your campus information system.
+    </p>
+
+    <div style="display:flex; flex-direction:column; gap:10px;">
+
+        <h:link outcome="login.xhtml"
+                value="Login"
+                style="
+                    background:#007bff;
+                    color:#fff;
+                    padding:10px;
+                    border-radius:4px;
+                    text-decoration:none;
+                    font-weight:bold;
+                    display:block;
+                "/>
+
+        <h:link outcome="register.xhtml"
+                value="Register"
+                style="
+                    background:#28a745;
+                    color:#fff;
+                    padding:10px;
+                    border-radius:4px;
+                    text-decoration:none;
+                    font-weight:bold;
+                    display:block;
+                "/>
+
+    </div>
+
+</div>
+
+</h:body>
+</html>

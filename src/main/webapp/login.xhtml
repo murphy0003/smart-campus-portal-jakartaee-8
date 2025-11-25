@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="http://xmlns.jcp.org/jsf/html">
+
+<h:head>
+    <title>Login</title>
+</h:head>
+
+<h:body style="display:flex; justify-content:center; align-items:center; height:100vh;">
+
+<div style="border:1px solid #ccc; padding:20px; border-radius:6px; width:300px; text-align:center;">
+
+    <h2>Login</h2>
+
+    <h:form>
+        <h:messages globalOnly="true" style="color:red"/>
+
+        <h:panelGrid columns="2" cellpadding="5" style="margin:auto; text-align:left;">
+
+            <h:outputLabel for="username" value="Username:" />
+            <h:inputText id="username" value="#{loginbean.username}" required="true"/>
+
+            <h:outputLabel for="password" value="Password:" />
+            <h:inputSecret id="password" value="#{loginbean.password}" required="true"/>
+
+        </h:panelGrid>
+
+        <br/>
+
+        <h:commandButton value="Login" action="#{loginbean.login}" style="width:100%;"/>
+
+        <p style="margin-top:10px;">
+            Don't have an account?
+            <h:link outcome="register.xhtml" value="Register"/>
+        </p>
+
+    </h:form>
+
+</div>
+
+</h:body>
+</html>
